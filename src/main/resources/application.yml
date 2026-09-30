@@ -1,0 +1,27 @@
+spring:
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/sys?allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: Ankit12345
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+server:
+  port: 9001
+
+jwt:
+  secret: mySuperSecretKeyForJwtAuthentication123456789
+  expiration: 86400000

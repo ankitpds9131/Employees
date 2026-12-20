@@ -1,0 +1,12 @@
+Method Overriding
+------------------
+
+when child class is defining the parent method in the child class
+with same parameter with same return type
+but the logic might be different
+
+we are doing method overriding for loose coupling
+
+
+
+println is saying I will call toString method to display the content
